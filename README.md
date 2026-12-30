@@ -65,7 +65,7 @@ FastAPI, SQLite, vanilla HTML/JS (MediaRecorder, Geolocation, SubtleCrypto), rep
 ## Acknowledgements
 
 - Open-source libraries: FastAPI, Uvicorn, reportlab, qrcode.
-- AI assistance: `<state which AI tools you used and for what, e.g. code help, writing help>`
+- AI assistance: `Claude and ChartGPT were used for code help, debugging and writing support`
 
 ## Challenges
 
