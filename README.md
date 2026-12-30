@@ -2,7 +2,7 @@
 
 One tap captures audio, time and location into a record that shows if anything is changed afterwards.
 
-**InnovateHER Hackathon: Girls Who Code** | Track: **Safety & Accessibility**
+🏆 **Winner, Safety & Accessibility Award**, InnovateHER Hackathon 2026 (Girls Who Code)
 
 > Project history: EvidenceTap was first built for HERHACK 2026 (Student Innovation track). For InnovateHER it has been revised and re-documented; see "What changed for InnovateHER" below.
 
